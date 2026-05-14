@@ -22,7 +22,7 @@ function App() {
       { id: 9, name: 'Baggy LRS Sweatpants', price: '$59.99', image: '👖' },
     ],
     shorts: [
-      { id: 10, name: 'LRS Basketball Shorts', price: '$39.99', image: '🩳' },
+      { id: 10, name: 'LRS Shorts', price: '$39.99', image: '🩳' },
       { id: 11, name: 'Mesh LRS Shorts', price: '$44.99', image: '🩳' },
       { id: 12, name: 'Oversized LRS Shorts', price: '$49.99', image: '🩳' },
     ],
@@ -109,7 +109,7 @@ function App() {
             className={`tab ${selectedCategory === 'shorts' ? 'active' : ''}`}
             onClick={() => setSelectedCategory('shorts')}
           >
-            BASKETBALL SHORTS
+            SHORTS
           </button>
         </div>
 
